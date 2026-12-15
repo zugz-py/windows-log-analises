@@ -57,4 +57,3 @@ Foram identificadas falhas de autenticação de origem local. Após a análise e
 - Coleta e proteção de evidências.
 - Documentação técnica.
 
-**Projeto prático de formação para Analista SOC Júnior.**
