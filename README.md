@@ -4,6 +4,8 @@
 
 Investigar eventos de segurança do Windows, identificando falhas e sucessos de autenticação e possíveis atividades suspeitas.
 
+### Evento 4624, 4625, 4672 4688 
+
 ## Ferramentas utilizadas
 
 | Ferramenta | Finalidade |
