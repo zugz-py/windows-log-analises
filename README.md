@@ -11,7 +11,7 @@ Investigar eventos de segurança do Windows, identificando falhas e sucessos de 
 | Visualizador de Eventos | Análise de logs |
 | PowerShell | Consulta e extração de eventos |
 | CSV | Armazenamento de evidências |
-| GitHub | Documentação da investigação |
+
 
 ## Eventos analisados
 
